@@ -1,0 +1,92 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Fundo */
+body {
+    background-color: #e5e5e5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #2b3a90;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+}
+
+header h1 {
+    font-size: 20px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+/* Foto */
+.foto {
+    margin: 20px 0;
+}
+
+.foto img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/* Lista */
+ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+/* Links */
+a {
+    color: #2b3a90;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+    background-color: #2b3a90;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 14px;
+}
